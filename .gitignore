@@ -1,0 +1,7 @@
+data/
+zamanalif_model/
+*.csv
+.ipynb_checkpoints/
+.DS_Store
+.ruff_cache/
+.deepeval/
