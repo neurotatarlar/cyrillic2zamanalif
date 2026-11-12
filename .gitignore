@@ -5,3 +5,4 @@ zamanalif_model/
 .DS_Store
 .ruff_cache/
 .deepeval/
+references/translit_tt_models/
