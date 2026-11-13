@@ -2,7 +2,7 @@
 
 A notebook for converting individual Tatar words from Cyrillic to Zamanalif. An optional sentence provides context for words whose spelling depends on usage.
 
-The model is fine-tuned from [google/byt5-small](https://huggingface.co/google/byt5-small). Trained weights are available on Hugging Face: **[add model link]**.
+The model is fine-tuned from [google/byt5-small](https://huggingface.co/google/byt5-small). Trained weights are available on Hugging Face: **https://huggingface.co/yasalma/cyrillic2zamanalif**.
 
 ## Files
 
