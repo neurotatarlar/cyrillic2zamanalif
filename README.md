@@ -8,6 +8,7 @@ The model is fine-tuned from [google/byt5-small](https://huggingface.co/google/b
 
 - `train_zamanalif_converter.ipynb` — data preparation, training, evaluation, and inference for ByT5;
 - `train_zamanalif_char_experiment.ipynb` — character-level CANINE experiment and comparison with ByT5;
+- `train_zamanalif_canine_ctc_experiment.ipynb` — CANINE + CTC experiment and standalone inference;
 - `requirements.txt` — dependencies.
 
 ## Input and output
@@ -97,3 +98,8 @@ def convert_canine(word: str, sentence: str = "") -> str:
 
 print(convert_canine("акт", "Сүз бу акт турында бара."))
 ```
+
+
+## CANINE + CTC experiment
+
+`train_zamanalif_canine_ctc_experiment.ipynb` trains a second CANINE variant using CTC. It learns from complete Cyrillic-to-Zamanalif word pairs. Trained weights are available on Hugging Face: **https://huggingface.co/yasalma/cyrillic2zamanalif_canine_ctc**.
