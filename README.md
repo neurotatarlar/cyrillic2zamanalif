@@ -49,5 +49,7 @@ Trained model: https://huggingface.co/yasalma/cyrillic2zamanalif
 Demo: https://huggingface.co/spaces/yasalma/cyrillic2zamanalif
 
 # Other experiments
-- https://huggingface.co/yasalma/cyrillic2zamanalif_canine_ctc
-- https://huggingface.co/yasalma/cyrillic2zamanalif_canine
+The experiments are related to the other training strategy: convert a single word based on context from cyrillic to zamanalif.
+- https://huggingface.co/yasalma/cyrillic2zamanalif_canine_ctc, [notebook](experiments/train_zamanalif_canine_ctc_experiment.ipynb)
+- https://huggingface.co/yasalma/cyrillic2zamanalif_canine, [notebook](experiments/train_zamanalif_char_experiment.ipynb)
+- The same `byt5-small`, but for word-level conversion: [notebook](experiments/train_zamanalif_converter.ipynb)
