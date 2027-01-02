@@ -47,3 +47,7 @@ print(convert("Мин татарча сөйләшәм."))
 Trained model: https://huggingface.co/yasalma/cyrillic2zamanalif
 
 Demo: https://huggingface.co/spaces/yasalma/cyrillic2zamanalif
+
+# Other experiments
+- https://huggingface.co/yasalma/cyrillic2zamanalif_canine_ctc
+- https://huggingface.co/yasalma/cyrillic2zamanalif_canine
