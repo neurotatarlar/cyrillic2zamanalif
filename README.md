@@ -1,5 +1,17 @@
-# Cyrillic to Zamanalif Converter
+# Tatar Cyrillic ↔ Zamanalif
+This project is intended solely for research into AI systems for the Tatar language. It explores how AI models can process Tatar texts written in Cyrillic and Latin scripts and transliterate between them. 
 
+[Train one ByT5 model for both directions](train_byt5_bidirectional.ipynb).
+
+Install with `pip install -r requirements.txt` and run the notebook from the repository root.
+
+After training, use `convert("Мин татарча сөйләшәм.", target="zamanalif")` or
+`convert("Min tatarça söyläşäm.", target="cyrillic")` for inference examples.
+
+The best checkpoint is saved in `byt5_bidirectional/best`.
+
+
+## Original Cyrillic → Zamanalif notebook
 A notebook for converting Tatar sentences from Cyrillic to Zamanalif.
 
 The model is fine-tuned from [google/byt5-small](https://huggingface.co/google/byt5-small) on sentence pairs from [yasalma/tt-cyrillic-to-latin-zamanalif](https://huggingface.co/datasets/yasalma/tt-cyrillic-to-latin-zamanalif).
