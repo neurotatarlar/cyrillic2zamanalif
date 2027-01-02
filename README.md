@@ -1,6 +1,6 @@
-# Tatar Cyrillic ↔ Zamanalif
 This project is intended solely for research into AI systems for the Tatar language. It explores how AI models can process Tatar texts written in Cyrillic and Latin scripts and transliterate between them. 
 
+# Tatar Cyrillic ↔ Zamanalif
 [Train one ByT5 model for both directions](train_byt5_bidirectional.ipynb).
 
 Install with `pip install -r requirements.txt` and run the notebook from the repository root.
