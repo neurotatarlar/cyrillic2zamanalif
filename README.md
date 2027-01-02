@@ -10,6 +10,7 @@ After training, use `convert("Мин татарча сөйләшәм.", target="
 
 The best checkpoint is saved in `byt5_bidirectional/best`.
 
+Trained model: https://huggingface.co/yasalma/tt-byt5-bidirectional
 
 ## Original Cyrillic → Zamanalif notebook
 A notebook for converting Tatar sentences from Cyrillic to Zamanalif.
@@ -42,3 +43,6 @@ The notebook loads the best checkpoint from `zamanalif_sentences/best` after tra
 ```python
 print(convert("Мин татарча сөйләшәм."))
 ```
+
+Trained model: https://huggingface.co/yasalma/cyrillic2zamanalif
+Demo: https://huggingface.co/spaces/yasalma/cyrillic2zamanalif
